@@ -12,7 +12,7 @@ Local replay results on the kit's dev window (kit's own engine port, run through
 
 ## Run it
 
-The grader runs the bot as `node /bot/main.ts`, speaking agent-fun/replay/v2 on stdin/stdout (one JSON line per batch, one reply line back). Standard library only; `vendor/makefun-bot.ts` is the kit's own protocol shim, vendored byte for byte. `tools/backtest.ts` replays the strategy on the kit's dev window: `node tools/backtest.ts <kit dir> ['{...params}']`.
+The grader runs the bot as `node /bot/main.ts`, speaking agent-fun/replay/v2 on stdin/stdout (one JSON line per batch, one reply line back). Standard library only; `vendor/makefun-bot.ts` is the kit's own protocol shim, vendored byte for byte.
 
 ---
 

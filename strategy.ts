@@ -17,7 +17,7 @@
 // stake per coin, so a single rug costs little and the guardrail coins come
 // from breadth, not size.
 //
-// Tuning on the dev window (tools/backtest.ts, kit's own engine port):
+// Tuning on the dev window (kit's own engine port):
 // the crowd test is what matters — minBuyers 4 -> -0.20 SOL, 5 -> -0.04,
 // 6 -> +0.08, 7 -> +0.01, 8 -> -0.02 — and a loose stop lets losers recover
 // instead of locking the loss in (slBps 1000 -> -0.20, 1500 -> +0.12,
